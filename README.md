@@ -29,6 +29,6 @@ Use `lsa` instead of `neural` for the classical embeddings, which need no model.
 - `rag/neural.py`: the neural embedding model
 - `rag/pipelines.py`: the five retrievers
 - `questions.py`: questions and evidence quotes
-- `corpus/docs`: invented company documents; `corpus/code`: modules copied from the Python 3.12 standard library (PSF licence)
+- `corpus/docs`: invented company documents; `corpus/code`: modules copied from the Python 3.12 standard library, unmodified, under the licence in `corpus/code/LICENSE.txt`
 
 Only retrieval is scored. No language model writes answers.
