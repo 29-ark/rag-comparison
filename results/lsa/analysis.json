@@ -1,0 +1,112 @@
+{
+ "pairs": {
+  "Semantic - Naive": [
+   0.27777666666666667,
+   0.15277666666666664,
+   0.3999983333333333
+  ],
+  "Graph - Naive": [
+   0.430555,
+   0.3138899583333333,
+   0.55
+  ],
+  "Code - Naive": [
+   0.305555,
+   0.18888833333333332,
+   0.42499833333333326
+  ],
+  "Agentic - Naive": [
+   0.430555,
+   0.3138883333333334,
+   0.5472216666666667
+  ],
+  "Graph - Semantic": [
+   0.15277833333333335,
+   0.05278000000000001,
+   0.255555
+  ],
+  "Code - Semantic": [
+   0.027778333333333332,
+   -0.06666666666666667,
+   0.125
+  ],
+  "Agentic - Semantic": [
+   0.15277833333333335,
+   0.058335,
+   0.24722333333333335
+  ],
+  "Code - Graph": [
+   -0.125,
+   -0.21666666666666667,
+   -0.041666666666666664
+  ],
+  "Agentic - Graph": [
+   0.0,
+   -0.041666666666666664,
+   0.05
+  ],
+  "Agentic - Code": [
+   0.125,
+   0.058333333333333334,
+   0.2
+  ]
+ },
+ "unanswered": [
+  [
+   "paraphrase",
+   "What pay do staff get for being available out of hours?"
+  ],
+  [
+   "paraphrase",
+   "How soon do we wipe the address and phone number of someone who stopped using us?"
+  ],
+  [
+   "paraphrase",
+   "Is it OK to deploy just before Christmas?"
+  ],
+  [
+   "paraphrase",
+   "What should people do if coolant leaks?"
+  ],
+  [
+   "paraphrase",
+   "Why did lorry drivers get outdated instructions in spring?"
+  ],
+  [
+   "paraphrase",
+   "What happens when an SMS keeps failing?"
+  ],
+  [
+   "paraphrase",
+   "How is a bad rollout reverted?"
+  ],
+  [
+   "paraphrase",
+   "Which site is biggest?"
+  ],
+  [
+   "paraphrase",
+   "How much money was lost when the medicine spoiled?"
+  ],
+  [
+   "multi-hop",
+   "Who can approve an urgent repair during the release freeze, by name?"
+  ],
+  [
+   "code",
+   "What does Queue.put raise when the queue is full and block is false?"
+  ],
+  [
+   "code",
+   "How does the scheduler run method sleep until the next event?"
+  ],
+  [
+   "code",
+   "How does the json decoder combine surrogate pairs in unicode escapes?"
+  ],
+  [
+   "code",
+   "In textwrap, how does the shorten function collapse whitespace before truncating?"
+  ]
+ ]
+}

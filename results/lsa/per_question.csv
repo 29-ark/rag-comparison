@@ -1,0 +1,301 @@
+pipeline,kind,question,recall,complete,precision,mrr,tokens
+Naive,lookup,When was Tarwick Freight founded?,0.0,0.0,0.0,0.0909,400
+Naive,lookup,How many pallets may a single Quayside booking contain?,0.0,0.0,0.0,0.2,400
+Naive,lookup,How often does each Frostwatch sensor report?,0.0,0.0,0.0,0.1,400
+Naive,lookup,What late fee does Tollgate add after 45 days?,1.0,1.0,0.03,0.5,400
+Naive,lookup,How long are Basalt copies kept?,0.0,0.0,0.0,0.1429,400
+Naive,lookup,When is Feldspar rebuilt?,1.0,1.0,0.025,0.5,400
+Naive,lookup,When does the on-call shift change over?,1.0,1.0,0.02,1.0,400
+Naive,lookup,How often are service credentials replaced?,0.0,0.0,0.0,0.0833,400
+Naive,lookup,How many customers were charged twice for September?,1.0,1.0,0.0225,1.0,400
+Naive,lookup,Who leads the Compass Team?,1.0,1.0,0.0175,0.25,400
+Naive,lookup,How fast do urgent Bellweather messages leave?,1.0,1.0,0.0175,1.0,400
+Naive,lookup,Where is the assembly point at the depot?,1.0,1.0,0.02,1.0,400
+Naive,paraphrase,What pay do staff get for being available out of hours?,0.0,0.0,0.0,0.0588,400
+Naive,paraphrase,How soon do we wipe the address and phone number of someone who stopped using us?,0.0,0.0,0.0,0,400
+Naive,paraphrase,Is it OK to deploy just before Christmas?,0.0,0.0,0.0,0,400
+Naive,paraphrase,"A password was committed to the repository, how quickly must we rotate it?",0.0,0.0,0.0,0.2,400
+Naive,paraphrase,What should people do if coolant leaks?,0.0,0.0,0.0,0.0714,400
+Naive,paraphrase,Why did lorry drivers get outdated instructions in spring?,0.0,0.0,0.0,0.0526,400
+Naive,paraphrase,How long can a door stay open before the system complains?,0.0,0.0,0.0,0.25,400
+Naive,paraphrase,What happens when an SMS keeps failing?,0.0,0.0,0.0,0,400
+Naive,paraphrase,How is a bad rollout reverted?,0.0,0.0,0.0,0,400
+Naive,paraphrase,Which site is biggest?,0.0,0.0,0.0,0,400
+Naive,paraphrase,What if route calculation overruns?,1.0,1.0,0.055,1.0,400
+Naive,paraphrase,How much money was lost when the medicine spoiled?,0.0,0.0,0.0,0.0294,400
+Naive,multi-hop,Who leads the team that owns Quayside?,0.5,0.0,0.02,0.5,400
+Naive,multi-hop,Who leads the team that owns Bellweather?,0.5,0.0,0.02,0.3333,400
+Naive,multi-hop,Who leads the team that owns Tollgate?,0.0,0.0,0.0,0.2,400
+Naive,multi-hop,How long are backups kept for the database that stores Quayside reservations?,0.5,0.0,0.0175,1.0,400
+Naive,multi-hop,After how long are raw readings deleted in the store that Frostwatch writes to?,0.0,0.0,0.0,0.25,400
+Naive,multi-hop,How often is the database behind the Wayfinder road map rebuilt?,1.0,1.0,0.045,0.5,400
+Naive,multi-hop,Which gateway failure stopped Frostwatch alarms from reaching people?,0.6667,0.0,0.05,1.0,400
+Naive,multi-hop,In which data hall does the queue that Wayfinder reads from run?,0.5,0.0,0.0275,0.0769,400
+Naive,multi-hop,"Who can approve an urgent repair during the release freeze, by name?",0.0,0.0,0.0,0,400
+Naive,multi-hop,From which depot does the leader of the team that owns Wayfinder work?,1.0,1.0,0.0525,0.5,400
+Naive,multi-hop,"Which service does Quayside call to check debts, and when are its invoices due?",0.5,0.0,0.03,0.3333,400
+Naive,multi-hop,What is the job of the person who added a daily test alarm after the July incident?,0.5,0.0,0.02,1.0,400
+Naive,global,Which services use the Basalt database?,0.0,0.0,0.0,0.25,400
+Naive,global,Which services depend on the Drumline queue?,0.0,0.0,0.0,0.25,400
+Naive,global,Which services send messages through Bellweather?,0.0,0.0,0.0,0.1667,400
+Naive,global,List every service owned by the Compass Team.,0.0,0.0,0.0,0,400
+Naive,global,Summarise the causes of all three incidents.,0.0,0.0,0.0,0.0667,400
+Naive,global,What follow-up actions came out of the incident reviews?,0.0,0.0,0.0,0.25,400
+Naive,global,Who are all the engineering team leads?,0.0,0.0,0.0,0.0909,400
+Naive,global,"What are the retention periods for contact details, invoices and sensor readings?",0.0,0.0,0.0,0.0625,400
+Naive,global,Which documents mention Odile Marsh and in what role?,0.0,0.0,0.0,0,400
+Naive,global,Where does Bram Okafor appear across the documents?,0.0,0.0,0.0,0.125,400
+Naive,global,What does each engineering team own?,0.0,0.0,0.0,0.2,400
+Naive,global,What events are connected to the Porto depot?,0.0,0.0,0.0,0.0213,400
+Naive,code,"In the json encoder, where is a circular reference detected for lists?",0.0,0.0,0.0,0.05,400
+Naive,code,Which function in the Python code makes a private temporary directory with 0o700 permissions?,0.0,0.0,0.0,0.0714,400
+Naive,code,What does Queue.put raise when the queue is full and block is false?,0.0,0.0,0.0,0.1111,400
+Naive,code,Where does queue task_done raise an error for too many calls?,0.0,0.0,0.0,0.1667,400
+Naive,code,How does the scheduler run method sleep until the next event?,0.0,0.0,0.0,0.0909,400
+Naive,code,How does heapreplace pop the smallest item and push a new one?,1.0,1.0,0.035,0.5,400
+Naive,code,"Which function returns total, used and free disk space?",1.0,1.0,0.0225,0.5,400
+Naive,code,How does the json decoder combine surrogate pairs in unicode escapes?,0.0,0.0,0.0,0,400
+Naive,code,What error does geometric_mean raise for an empty dataset?,0.0,0.0,0.02,0,400
+Naive,code,"In textwrap, how does the shorten function collapse whitespace before truncating?",0.0,0.0,0.0,0.0213,400
+Naive,code,Where does copyfile refuse to copy a file onto itself?,1.0,1.0,0.065,0.5,400
+Naive,code,How does insort_right place a new element into a sorted list?,0.0,0.0,0.0,0.0909,400
+Semantic,lookup,When was Tarwick Freight founded?,1.0,1.0,0.02,0.5,400
+Semantic,lookup,How many pallets may a single Quayside booking contain?,1.0,1.0,0.025,1.0,400
+Semantic,lookup,How often does each Frostwatch sensor report?,1.0,1.0,0.015,0.5,400
+Semantic,lookup,What late fee does Tollgate add after 45 days?,1.0,1.0,0.03,1.0,400
+Semantic,lookup,How long are Basalt copies kept?,0.0,0.0,0.0,0.0909,400
+Semantic,lookup,When is Feldspar rebuilt?,1.0,1.0,0.025,1.0,400
+Semantic,lookup,When does the on-call shift change over?,1.0,1.0,0.02,0.3333,400
+Semantic,lookup,How often are service credentials replaced?,1.0,1.0,0.02,0.5,400
+Semantic,lookup,How many customers were charged twice for September?,1.0,1.0,0.0225,1.0,400
+Semantic,lookup,Who leads the Compass Team?,1.0,1.0,0.0175,0.3333,400
+Semantic,lookup,How fast do urgent Bellweather messages leave?,1.0,1.0,0.0175,0.5,400
+Semantic,lookup,Where is the assembly point at the depot?,1.0,1.0,0.02,1.0,400
+Semantic,paraphrase,What pay do staff get for being available out of hours?,0.0,0.0,0.0,0,400
+Semantic,paraphrase,How soon do we wipe the address and phone number of someone who stopped using us?,0.0,0.0,0.0,0,400
+Semantic,paraphrase,Is it OK to deploy just before Christmas?,0.0,0.0,0.0,0,400
+Semantic,paraphrase,"A password was committed to the repository, how quickly must we rotate it?",1.0,1.0,0.035,0.1,400
+Semantic,paraphrase,What should people do if coolant leaks?,0.0,0.0,0.0,0.0909,400
+Semantic,paraphrase,Why did lorry drivers get outdated instructions in spring?,0.0,0.0,0.0,0.0303,400
+Semantic,paraphrase,How long can a door stay open before the system complains?,1.0,1.0,0.0225,1.0,400
+Semantic,paraphrase,What happens when an SMS keeps failing?,0.0,0.0,0.0,0,400
+Semantic,paraphrase,How is a bad rollout reverted?,0.0,0.0,0.0,0,400
+Semantic,paraphrase,Which site is biggest?,0.0,0.0,0.0,0,400
+Semantic,paraphrase,What if route calculation overruns?,1.0,1.0,0.055,0.1,400
+Semantic,paraphrase,How much money was lost when the medicine spoiled?,0.0,0.0,0.0,0,400
+Semantic,multi-hop,Who leads the team that owns Quayside?,1.0,1.0,0.0375,1.0,400
+Semantic,multi-hop,Who leads the team that owns Bellweather?,1.0,1.0,0.0375,0.3333,400
+Semantic,multi-hop,Who leads the team that owns Tollgate?,1.0,1.0,0.0375,0.5,400
+Semantic,multi-hop,How long are backups kept for the database that stores Quayside reservations?,1.0,1.0,0.0575,0.3333,400
+Semantic,multi-hop,After how long are raw readings deleted in the store that Frostwatch writes to?,0.5,0.0,0.0175,0.3333,400
+Semantic,multi-hop,How often is the database behind the Wayfinder road map rebuilt?,1.0,1.0,0.045,1.0,400
+Semantic,multi-hop,Which gateway failure stopped Frostwatch alarms from reaching people?,1.0,1.0,0.065,1.0,400
+Semantic,multi-hop,In which data hall does the queue that Wayfinder reads from run?,1.0,1.0,0.0475,1.0,400
+Semantic,multi-hop,"Who can approve an urgent repair during the release freeze, by name?",0.0,0.0,0.0,0.0263,400
+Semantic,multi-hop,From which depot does the leader of the team that owns Wayfinder work?,0.0,0.0,0.0125,0.0833,400
+Semantic,multi-hop,"Which service does Quayside call to check debts, and when are its invoices due?",1.0,1.0,0.0475,1.0,400
+Semantic,multi-hop,What is the job of the person who added a daily test alarm after the July incident?,0.5,0.0,0.02,0.5,400
+Semantic,global,Which services use the Basalt database?,0.0,0.0,0.0,0.0769,400
+Semantic,global,Which services depend on the Drumline queue?,1.0,1.0,0.055,0.5,400
+Semantic,global,Which services send messages through Bellweather?,1.0,1.0,0.03,0.2,400
+Semantic,global,List every service owned by the Compass Team.,0.0,0.0,0.0,0.0455,400
+Semantic,global,Summarise the causes of all three incidents.,0.0,0.0,0.0,0.1,400
+Semantic,global,What follow-up actions came out of the incident reviews?,0.0,0.0,0.0,0.05,400
+Semantic,global,Who are all the engineering team leads?,1.0,1.0,0.07,1.0,400
+Semantic,global,"What are the retention periods for contact details, invoices and sensor readings?",0.3333,0.0,0.035,0.25,400
+Semantic,global,Which documents mention Odile Marsh and in what role?,1.0,1.0,0.05,0.25,400
+Semantic,global,Where does Bram Okafor appear across the documents?,0.0,0.0,0.0,0.125,400
+Semantic,global,What does each engineering team own?,1.0,1.0,0.065,1.0,400
+Semantic,global,What events are connected to the Porto depot?,0.0,0.0,0.0,0.1111,400
+Semantic,code,"In the json encoder, where is a circular reference detected for lists?",1.0,1.0,0.0225,0.2,400
+Semantic,code,Which function in the Python code makes a private temporary directory with 0o700 permissions?,0.0,0.0,0.0,0.025,400
+Semantic,code,What does Queue.put raise when the queue is full and block is false?,0.0,0.0,0.0,0.0588,400
+Semantic,code,Where does queue task_done raise an error for too many calls?,1.0,1.0,0.0325,0.3333,400
+Semantic,code,How does the scheduler run method sleep until the next event?,0.0,0.0,0.0,0,400
+Semantic,code,How does heapreplace pop the smallest item and push a new one?,0.0,0.0,0.0075,0.2,400
+Semantic,code,"Which function returns total, used and free disk space?",1.0,1.0,0.0225,0.5,400
+Semantic,code,How does the json decoder combine surrogate pairs in unicode escapes?,0.0,0.0,0.0,0,400
+Semantic,code,What error does geometric_mean raise for an empty dataset?,1.0,1.0,0.0325,0.0769,400
+Semantic,code,"In textwrap, how does the shorten function collapse whitespace before truncating?",0.0,0.0,0.0,0.0357,400
+Semantic,code,Where does copyfile refuse to copy a file onto itself?,1.0,1.0,0.065,1.0,400
+Semantic,code,How does insort_right place a new element into a sorted list?,0.0,0.0,0.0,0.04,400
+Graph,lookup,When was Tarwick Freight founded?,1.0,1.0,0.02,1.0,400
+Graph,lookup,How many pallets may a single Quayside booking contain?,1.0,1.0,0.025,1.0,400
+Graph,lookup,How often does each Frostwatch sensor report?,1.0,1.0,0.015,1.0,400
+Graph,lookup,What late fee does Tollgate add after 45 days?,1.0,1.0,0.03,1.0,400
+Graph,lookup,How long are Basalt copies kept?,1.0,1.0,0.04,0.5,400
+Graph,lookup,When is Feldspar rebuilt?,1.0,1.0,0.025,1.0,400
+Graph,lookup,When does the on-call shift change over?,1.0,1.0,0.02,0.3333,400
+Graph,lookup,How often are service credentials replaced?,1.0,1.0,0.02,1.0,400
+Graph,lookup,How many customers were charged twice for September?,1.0,1.0,0.0225,1.0,400
+Graph,lookup,Who leads the Compass Team?,1.0,1.0,0.0175,0.5,400
+Graph,lookup,How fast do urgent Bellweather messages leave?,1.0,1.0,0.0175,1.0,400
+Graph,lookup,Where is the assembly point at the depot?,1.0,1.0,0.02,1.0,400
+Graph,paraphrase,What pay do staff get for being available out of hours?,0.0,0.0,0.0,0,400
+Graph,paraphrase,How soon do we wipe the address and phone number of someone who stopped using us?,0.0,0.0,0.0,0,400
+Graph,paraphrase,Is it OK to deploy just before Christmas?,0.0,0.0,0.0,0,400
+Graph,paraphrase,"A password was committed to the repository, how quickly must we rotate it?",1.0,1.0,0.035,1.0,400
+Graph,paraphrase,What should people do if coolant leaks?,0.0,0.0,0.0,0,400
+Graph,paraphrase,Why did lorry drivers get outdated instructions in spring?,0.0,0.0,0.0,0,400
+Graph,paraphrase,How long can a door stay open before the system complains?,1.0,1.0,0.0225,1.0,400
+Graph,paraphrase,What happens when an SMS keeps failing?,0.0,0.0,0.0,0,400
+Graph,paraphrase,How is a bad rollout reverted?,0.0,0.0,0.0,0,400
+Graph,paraphrase,Which site is biggest?,0.0,0.0,0.0,0,400
+Graph,paraphrase,What if route calculation overruns?,1.0,1.0,0.055,0.1429,400
+Graph,paraphrase,How much money was lost when the medicine spoiled?,0.0,0.0,0.0,0,400
+Graph,multi-hop,Who leads the team that owns Quayside?,1.0,1.0,0.0375,0.5,400
+Graph,multi-hop,Who leads the team that owns Bellweather?,1.0,1.0,0.0375,0.5,400
+Graph,multi-hop,Who leads the team that owns Tollgate?,1.0,1.0,0.0375,0.5,400
+Graph,multi-hop,How long are backups kept for the database that stores Quayside reservations?,1.0,1.0,0.0575,1.0,400
+Graph,multi-hop,After how long are raw readings deleted in the store that Frostwatch writes to?,1.0,1.0,0.0425,1.0,400
+Graph,multi-hop,How often is the database behind the Wayfinder road map rebuilt?,1.0,1.0,0.045,1.0,400
+Graph,multi-hop,Which gateway failure stopped Frostwatch alarms from reaching people?,1.0,1.0,0.065,1.0,400
+Graph,multi-hop,In which data hall does the queue that Wayfinder reads from run?,1.0,1.0,0.0475,1.0,400
+Graph,multi-hop,"Who can approve an urgent repair during the release freeze, by name?",0.0,0.0,0.0,0,400
+Graph,multi-hop,From which depot does the leader of the team that owns Wayfinder work?,1.0,1.0,0.0525,0.5,400
+Graph,multi-hop,"Which service does Quayside call to check debts, and when are its invoices due?",0.5,0.0,0.03,1.0,400
+Graph,multi-hop,What is the job of the person who added a daily test alarm after the July incident?,1.0,1.0,0.045,0.3333,400
+Graph,global,Which services use the Basalt database?,1.0,1.0,0.035,0.25,400
+Graph,global,Which services depend on the Drumline queue?,1.0,1.0,0.055,1.0,400
+Graph,global,Which services send messages through Bellweather?,1.0,1.0,0.03,0.2,400
+Graph,global,List every service owned by the Compass Team.,1.0,1.0,0.04,0.25,400
+Graph,global,Summarise the causes of all three incidents.,0.3333,0.0,0.0375,0.5,400
+Graph,global,What follow-up actions came out of the incident reviews?,1.0,1.0,0.0625,1.0,400
+Graph,global,Who are all the engineering team leads?,1.0,1.0,0.07,0.3333,400
+Graph,global,"What are the retention periods for contact details, invoices and sensor readings?",0.6667,0.0,0.05,0.25,400
+Graph,global,Which documents mention Odile Marsh and in what role?,1.0,1.0,0.05,0.5,400
+Graph,global,Where does Bram Okafor appear across the documents?,1.0,1.0,0.0375,1.0,400
+Graph,global,What does each engineering team own?,1.0,1.0,0.065,1.0,400
+Graph,global,What events are connected to the Porto depot?,1.0,1.0,0.04,0.25,400
+Graph,code,"In the json encoder, where is a circular reference detected for lists?",0.0,0.0,0.0,0,400
+Graph,code,Which function in the Python code makes a private temporary directory with 0o700 permissions?,0.0,0.0,0.0,0.0909,400
+Graph,code,What does Queue.put raise when the queue is full and block is false?,0.0,0.0,0.0,0.0714,400
+Graph,code,Where does queue task_done raise an error for too many calls?,1.0,1.0,0.0325,0.5,400
+Graph,code,How does the scheduler run method sleep until the next event?,0.0,0.0,0.0,0.125,400
+Graph,code,How does heapreplace pop the smallest item and push a new one?,1.0,1.0,0.035,0.3333,400
+Graph,code,"Which function returns total, used and free disk space?",1.0,1.0,0.0225,0.3333,400
+Graph,code,How does the json decoder combine surrogate pairs in unicode escapes?,0.0,0.0,0.0,0.0435,400
+Graph,code,What error does geometric_mean raise for an empty dataset?,1.0,1.0,0.0325,0.5,400
+Graph,code,"In textwrap, how does the shorten function collapse whitespace before truncating?",0.0,0.0,0.0,0.2,400
+Graph,code,Where does copyfile refuse to copy a file onto itself?,1.0,1.0,0.065,0.5,400
+Graph,code,How does insort_right place a new element into a sorted list?,1.0,1.0,0.02,0.5,400
+Code,lookup,When was Tarwick Freight founded?,1.0,1.0,0.02,0.2,400
+Code,lookup,How many pallets may a single Quayside booking contain?,1.0,1.0,0.025,1.0,400
+Code,lookup,How often does each Frostwatch sensor report?,1.0,1.0,0.015,1.0,400
+Code,lookup,What late fee does Tollgate add after 45 days?,1.0,1.0,0.03,1.0,400
+Code,lookup,How long are Basalt copies kept?,0.0,0.0,0.0,0.2,400
+Code,lookup,When is Feldspar rebuilt?,1.0,1.0,0.025,1.0,400
+Code,lookup,When does the on-call shift change over?,1.0,1.0,0.02,1.0,400
+Code,lookup,How often are service credentials replaced?,1.0,1.0,0.02,1.0,400
+Code,lookup,How many customers were charged twice for September?,1.0,1.0,0.0225,1.0,400
+Code,lookup,Who leads the Compass Team?,1.0,1.0,0.0175,0.5,400
+Code,lookup,How fast do urgent Bellweather messages leave?,1.0,1.0,0.015,0.1667,400
+Code,lookup,Where is the assembly point at the depot?,1.0,1.0,0.02,1.0,400
+Code,paraphrase,What pay do staff get for being available out of hours?,0.0,0.0,0.0,0,400
+Code,paraphrase,How soon do we wipe the address and phone number of someone who stopped using us?,0.0,0.0,0.0,0,400
+Code,paraphrase,Is it OK to deploy just before Christmas?,0.0,0.0,0.0,0,400
+Code,paraphrase,"A password was committed to the repository, how quickly must we rotate it?",1.0,1.0,0.035,1.0,400
+Code,paraphrase,What should people do if coolant leaks?,0.0,0.0,0.0,0.0588,400
+Code,paraphrase,Why did lorry drivers get outdated instructions in spring?,0.0,0.0,0.0,0.0167,400
+Code,paraphrase,How long can a door stay open before the system complains?,1.0,1.0,0.0225,1.0,400
+Code,paraphrase,What happens when an SMS keeps failing?,0.0,0.0,0.0,0,400
+Code,paraphrase,How is a bad rollout reverted?,0.0,0.0,0.0,0,400
+Code,paraphrase,Which site is biggest?,0.0,0.0,0.0,0,400
+Code,paraphrase,What if route calculation overruns?,0.0,0.0,0.0,0.05,400
+Code,paraphrase,How much money was lost when the medicine spoiled?,0.0,0.0,0.0,0.0476,400
+Code,multi-hop,Who leads the team that owns Quayside?,1.0,1.0,0.0375,0.3333,400
+Code,multi-hop,Who leads the team that owns Bellweather?,1.0,1.0,0.0375,0.25,400
+Code,multi-hop,Who leads the team that owns Tollgate?,0.5,0.0,0.0175,0.25,400
+Code,multi-hop,How long are backups kept for the database that stores Quayside reservations?,0.0,0.0,0.0,0.2,400
+Code,multi-hop,After how long are raw readings deleted in the store that Frostwatch writes to?,0.5,0.0,0.0175,1.0,400
+Code,multi-hop,How often is the database behind the Wayfinder road map rebuilt?,1.0,1.0,0.045,1.0,400
+Code,multi-hop,Which gateway failure stopped Frostwatch alarms from reaching people?,1.0,1.0,0.065,1.0,400
+Code,multi-hop,In which data hall does the queue that Wayfinder reads from run?,1.0,1.0,0.0475,0.25,400
+Code,multi-hop,"Who can approve an urgent repair during the release freeze, by name?",0.0,0.0,0.0,0.0256,400
+Code,multi-hop,From which depot does the leader of the team that owns Wayfinder work?,1.0,1.0,0.0525,0.5,400
+Code,multi-hop,"Which service does Quayside call to check debts, and when are its invoices due?",0.5,0.0,0.03,1.0,400
+Code,multi-hop,What is the job of the person who added a daily test alarm after the July incident?,0.5,0.0,0.02,0.5,400
+Code,global,Which services use the Basalt database?,0.0,0.0,0.0,0.0278,400
+Code,global,Which services depend on the Drumline queue?,1.0,1.0,0.055,0.2,400
+Code,global,Which services send messages through Bellweather?,1.0,1.0,0.03,0.2,400
+Code,global,List every service owned by the Compass Team.,0.0,0.0,0.0,0.0476,400
+Code,global,Summarise the causes of all three incidents.,0.3333,0.0,0.0525,0.2,400
+Code,global,What follow-up actions came out of the incident reviews?,1.0,1.0,0.0625,1.0,400
+Code,global,Who are all the engineering team leads?,1.0,1.0,0.07,0.3333,400
+Code,global,"What are the retention periods for contact details, invoices and sensor readings?",0.6667,0.0,0.05,0.3333,400
+Code,global,Which documents mention Odile Marsh and in what role?,0.5,0.0,0.0325,0.2,400
+Code,global,Where does Bram Okafor appear across the documents?,0.5,0.0,0.0175,0.5,400
+Code,global,What does each engineering team own?,1.0,1.0,0.065,1.0,400
+Code,global,What events are connected to the Porto depot?,0.0,0.0,0.0,0.0588,400
+Code,code,"In the json encoder, where is a circular reference detected for lists?",0.0,0.0,0.0,0.0278,400
+Code,code,Which function in the Python code makes a private temporary directory with 0o700 permissions?,1.0,1.0,0.02,0.5,400
+Code,code,What does Queue.put raise when the queue is full and block is false?,0.0,0.0,0.0,0.125,400
+Code,code,Where does queue task_done raise an error for too many calls?,1.0,1.0,0.0325,1.0,400
+Code,code,How does the scheduler run method sleep until the next event?,0.0,0.0,0.0,0.25,400
+Code,code,How does heapreplace pop the smallest item and push a new one?,1.0,1.0,0.035,0.3333,400
+Code,code,"Which function returns total, used and free disk space?",1.0,1.0,0.0225,0.3333,400
+Code,code,How does the json decoder combine surrogate pairs in unicode escapes?,0.0,0.0,0.0,0.0256,400
+Code,code,What error does geometric_mean raise for an empty dataset?,1.0,1.0,0.0325,1.0,400
+Code,code,"In textwrap, how does the shorten function collapse whitespace before truncating?",0.0,0.0,0.0,0.0714,400
+Code,code,Where does copyfile refuse to copy a file onto itself?,1.0,1.0,0.065,1.0,400
+Code,code,How does insort_right place a new element into a sorted list?,1.0,1.0,0.02,0.3333,400
+Agentic,lookup,When was Tarwick Freight founded?,1.0,1.0,0.02,0.5,400
+Agentic,lookup,How many pallets may a single Quayside booking contain?,1.0,1.0,0.025,1.0,400
+Agentic,lookup,How often does each Frostwatch sensor report?,1.0,1.0,0.015,1.0,400
+Agentic,lookup,What late fee does Tollgate add after 45 days?,1.0,1.0,0.03,1.0,400
+Agentic,lookup,How long are Basalt copies kept?,1.0,1.0,0.04,0.25,400
+Agentic,lookup,When is Feldspar rebuilt?,1.0,1.0,0.025,1.0,400
+Agentic,lookup,When does the on-call shift change over?,1.0,1.0,0.02,0.2,400
+Agentic,lookup,How often are service credentials replaced?,1.0,1.0,0.02,0.5,400
+Agentic,lookup,How many customers were charged twice for September?,1.0,1.0,0.0225,1.0,400
+Agentic,lookup,Who leads the Compass Team?,1.0,1.0,0.0175,0.5,400
+Agentic,lookup,How fast do urgent Bellweather messages leave?,1.0,1.0,0.0175,1.0,400
+Agentic,lookup,Where is the assembly point at the depot?,1.0,1.0,0.02,1.0,400
+Agentic,paraphrase,What pay do staff get for being available out of hours?,0.0,0.0,0.0,0,400
+Agentic,paraphrase,How soon do we wipe the address and phone number of someone who stopped using us?,0.0,0.0,0.0,0,400
+Agentic,paraphrase,Is it OK to deploy just before Christmas?,0.0,0.0,0.0,0,400
+Agentic,paraphrase,"A password was committed to the repository, how quickly must we rotate it?",1.0,1.0,0.035,0.5,400
+Agentic,paraphrase,What should people do if coolant leaks?,0.0,0.0,0.0,0.0476,400
+Agentic,paraphrase,Why did lorry drivers get outdated instructions in spring?,0.0,0.0,0.0,0.0154,400
+Agentic,paraphrase,How long can a door stay open before the system complains?,1.0,1.0,0.0225,1.0,400
+Agentic,paraphrase,What happens when an SMS keeps failing?,0.0,0.0,0.0,0,400
+Agentic,paraphrase,How is a bad rollout reverted?,0.0,0.0,0.0,0,400
+Agentic,paraphrase,Which site is biggest?,0.0,0.0,0.0,0,400
+Agentic,paraphrase,What if route calculation overruns?,1.0,1.0,0.055,0.0714,400
+Agentic,paraphrase,How much money was lost when the medicine spoiled?,0.0,0.0,0.0,0,400
+Agentic,multi-hop,Who leads the team that owns Quayside?,1.0,1.0,0.0375,1.0,400
+Agentic,multi-hop,Who leads the team that owns Bellweather?,1.0,1.0,0.0375,0.25,400
+Agentic,multi-hop,Who leads the team that owns Tollgate?,1.0,1.0,0.0375,0.5,400
+Agentic,multi-hop,How long are backups kept for the database that stores Quayside reservations?,1.0,1.0,0.0575,0.5,400
+Agentic,multi-hop,After how long are raw readings deleted in the store that Frostwatch writes to?,1.0,1.0,0.0425,0.5,400
+Agentic,multi-hop,How often is the database behind the Wayfinder road map rebuilt?,1.0,1.0,0.045,1.0,400
+Agentic,multi-hop,Which gateway failure stopped Frostwatch alarms from reaching people?,1.0,1.0,0.065,1.0,400
+Agentic,multi-hop,In which data hall does the queue that Wayfinder reads from run?,1.0,1.0,0.0475,1.0,400
+Agentic,multi-hop,"Who can approve an urgent repair during the release freeze, by name?",0.0,0.0,0.0,0.0118,400
+Agentic,multi-hop,From which depot does the leader of the team that owns Wayfinder work?,1.0,1.0,0.0525,0.25,400
+Agentic,multi-hop,"Which service does Quayside call to check debts, and when are its invoices due?",1.0,1.0,0.0475,1.0,400
+Agentic,multi-hop,What is the job of the person who added a daily test alarm after the July incident?,0.5,0.0,0.02,0.3333,400
+Agentic,global,Which services use the Basalt database?,1.0,1.0,0.035,0.125,400
+Agentic,global,Which services depend on the Drumline queue?,1.0,1.0,0.055,1.0,400
+Agentic,global,Which services send messages through Bellweather?,1.0,1.0,0.03,0.2,400
+Agentic,global,List every service owned by the Compass Team.,0.5,0.0,0.02,0.125,400
+Agentic,global,Summarise the causes of all three incidents.,0.3333,0.0,0.0375,0.25,400
+Agentic,global,What follow-up actions came out of the incident reviews?,1.0,1.0,0.0625,0.5,400
+Agentic,global,Who are all the engineering team leads?,1.0,1.0,0.07,1.0,400
+Agentic,global,"What are the retention periods for contact details, invoices and sensor readings?",0.6667,0.0,0.05,0.1429,400
+Agentic,global,Which documents mention Odile Marsh and in what role?,1.0,1.0,0.05,0.5,400
+Agentic,global,Where does Bram Okafor appear across the documents?,1.0,1.0,0.0375,1.0,400
+Agentic,global,What does each engineering team own?,1.0,1.0,0.065,1.0,400
+Agentic,global,What events are connected to the Porto depot?,0.5,0.0,0.0125,0.25,400
+Agentic,code,"In the json encoder, where is a circular reference detected for lists?",0.0,0.0,0.0,0.0278,400
+Agentic,code,Which function in the Python code makes a private temporary directory with 0o700 permissions?,1.0,1.0,0.02,0.5,400
+Agentic,code,What does Queue.put raise when the queue is full and block is false?,0.0,0.0,0.0,0.125,400
+Agentic,code,Where does queue task_done raise an error for too many calls?,1.0,1.0,0.0325,1.0,400
+Agentic,code,How does the scheduler run method sleep until the next event?,0.0,0.0,0.0,0.25,400
+Agentic,code,How does heapreplace pop the smallest item and push a new one?,1.0,1.0,0.035,0.3333,400
+Agentic,code,"Which function returns total, used and free disk space?",1.0,1.0,0.0225,0.3333,400
+Agentic,code,How does the json decoder combine surrogate pairs in unicode escapes?,0.0,0.0,0.0,0.0256,400
+Agentic,code,What error does geometric_mean raise for an empty dataset?,1.0,1.0,0.0325,1.0,400
+Agentic,code,"In textwrap, how does the shorten function collapse whitespace before truncating?",0.0,0.0,0.0,0.0714,400
+Agentic,code,Where does copyfile refuse to copy a file onto itself?,1.0,1.0,0.065,0.5,400
+Agentic,code,How does insort_right place a new element into a sorted list?,1.0,1.0,0.02,0.3333,400
